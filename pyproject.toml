@@ -1,0 +1,24 @@
+[project]
+name = "get-api"
+version = "0.1.0"
+description = "A concurrent-safe Word of the Day REST API with a rolling 30-day non-repetition policy."
+readme = "README.md"
+authors = [
+    { name = "samarth_ad", email = "samarthad950@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "uvicorn>=0.54.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.16.2",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]

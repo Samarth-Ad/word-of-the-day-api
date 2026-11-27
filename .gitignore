@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Database
+data/*.db
+data/*.db-*
+
+# Environment variables
+.env
+
+# Build artifacts
+dist/
+build/
